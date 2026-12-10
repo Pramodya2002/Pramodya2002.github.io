@@ -203,14 +203,25 @@ function App() {
       tags: ['React', 'Laravel', 'TailwindCSS', 'MySQL', 'PWA'],
     },
     {
-      title: 'AgriOps - Farm Operations Management Platform',
+      title: 'Agriculture Management Project',
       image: '/projects/agriops.png',
-      alt: 'AgriOps',
+      alt: 'Agriculture Management Project',
+  
       description:
-        'A comprehensive farm operations and processing management system that digitizes the full agricultural workflow from cultivation to sales and profit tracking. Includes field & crop management, worker tasks, harvest inventory, processing, shop sales, and automated profit reports with full Sinhala localization support.',
-      tags: ['React', 'Laravel', 'TailwindCSS', 'MySQL'],
-
-    },
+        'Contributed to the development of a comprehensive agriculture management platform while taking on the role of Project Manager. Applied Agile project management practices to coordinate development activities, manage sprint planning, track progress, organize tasks, facilitate team collaboration, and support the successful delivery of project milestones.',
+  
+      tags: [
+        'Project Management',
+        'Agile',
+        'Scrum',
+        'Sprint Planning',
+        'Team Coordination',
+        'React',
+        'Laravel',
+        'TailwindCSS',
+        'MySQL'
+      ],
+  },
   ];
 
   const technicalSkills = [
@@ -229,6 +240,25 @@ function App() {
     {
       title: 'Tools & Technologies',
       skills: ['MySQL', 'Docker', 'Git', 'VS Code', 'Visual Studio', 'IntelliJ IDEA', 'Jira', 'Notion', 'Asana'],
+    },
+    {
+        title: 'Project Management',
+        skills: [
+          'Agile Project Management',
+          'Scrum',
+          'Sprint Planning',
+          'Task Management',
+          'Project Coordination',
+          'Requirements Management',
+          'Project Documentation',
+          'Progress Tracking',
+          'Risk Management',
+          'Team Collaboration',
+          'Stakeholder Communication',
+          'Jira',
+          'Notion',
+          'Asana',
+        ],
     },
   ];
 
@@ -543,6 +573,20 @@ function App() {
                 'Collaborating with senior developers on feature implementation and performance optimization',
                 'Working in Agile environment with sprint planning and iterative development',
               ],
+            },
+            {
+                role: 'Project Manager',
+                company: 'Agriculture Management Project',
+                date: 'Project Management Experience',
+                points: [
+                  'Took on the responsibility of managing and coordinating the development of an agriculture management project',
+                  'Applied Agile project management principles and Scrum methodologies throughout the development lifecycle',
+                  'Organized sprint planning, task prioritization, and development activities',
+                  'Managed project timelines, milestones, and progress tracking',
+                  'Coordinated team collaboration and facilitated effective communication',
+                  'Managed project requirements, documentation, risks, and development priorities',
+                  'Monitored project progress and followed up on deliverables to support timely completion',
+                ],
             },
             {
               role: 'WordPress Developer (Part-time)',
